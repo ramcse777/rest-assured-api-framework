@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Single User Response Schema",
+  "type": "object",
+  "required": ["data"],
+  "properties": {
+
+    "data": {
+      "type": "object",
+      "required": ["id", "email", "first_name", "last_name", "avatar"],
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "User ID must be positive integer"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Must be valid email format"
+        },
+        "first_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "First name cannot be empty"
+        },
+        "last_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Last name cannot be empty"
+        },
+        "avatar": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "Avatar must be a secure HTTPS URL"
+        }
+      },
+      "additionalProperties": false
+    }
+
+
+
+  },
+  "additionalProperties": true
+}

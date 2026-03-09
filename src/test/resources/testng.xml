@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="API Automation Suite" verbose="2">
+
+    <!-- Run all CRUD tests -->
+    <test name="CRUD Tests">
+        <classes>
+            <class name="com.apitest.CrudOperationsTest"/>
+            <class name="com.apitest.CrudChainedTest"/>
+            <class name="com.apitest.CrudWithSetupTeardownTest"/>
+        </classes>
+    </test>
+
+    <!-- Run validation tests -->
+    <test name="Validation Tests">
+        <classes>
+            <class name="com.apitest.UserApiTest"/>
+            <class name="com.apitest.SchemaValidationTest"/>
+        </classes>
+    </test>
+
+</suite>
