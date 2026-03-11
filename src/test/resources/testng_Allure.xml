@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Allure Report Automation Suite" verbose="2">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="Allure User Management API">
+        <classes>
+            <class name="com.apitest.AllureAnnotatedTest"/>
+        </classes>
+    </test>
+</suite>

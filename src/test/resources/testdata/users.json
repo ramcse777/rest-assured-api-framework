@@ -1,0 +1,26 @@
+[
+  {
+    "name"           : "Alice Johnson",
+    "job"            : "QA Engineer",
+    "expectedStatus" : 201,
+    "scenario"       : "Standard QA user"
+  },
+  {
+    "name"           : "Bob Smith",
+    "job"            : "Senior Developer",
+    "expectedStatus" : 201,
+    "scenario"       : "Senior dev user"
+  },
+  {
+    "name"           : "Carol White",
+    "job"            : "Product Manager",
+    "expectedStatus" : 201,
+    "scenario"       : "PM user"
+  },
+  {
+    "name"           : "David Lee",
+    "job"            : "DevOps Engineer",
+    "expectedStatus" : 201,
+    "scenario"       : "DevOps user"
+  }
+]

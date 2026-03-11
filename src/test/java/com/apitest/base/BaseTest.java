@@ -1,5 +1,6 @@
 package com.apitest.base;
 
+import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.RestAssured;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.builder.ResponseSpecBuilder;
@@ -34,6 +35,7 @@ public class BaseTest {
                 .setAccept(ContentType.JSON)
                 .setContentType(ContentType.JSON)
                 .log(io.restassured.filter.log.LogDetail.URI)
+                .addFilter(new AllureRestAssured())
                 .build();
         // Build reusable RESPONSE specification
        responseSpec =new ResponseSpecBuilder()

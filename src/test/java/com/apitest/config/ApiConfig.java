@@ -1,5 +1,6 @@
 package com.apitest.config;
 
+import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.builder.ResponseSpecBuilder;
 import io.restassured.http.ContentType;
@@ -23,6 +24,7 @@ public class ApiConfig {
                 .addHeader("x-api-key", "reqres_554fea8cf33d4e9b9412865a9bcfdfe5")
                 .setContentType(ContentType.JSON)
                 .setAccept(ContentType.JSON)
+                .addFilter(new AllureRestAssured())
                 .build();
     }
 
